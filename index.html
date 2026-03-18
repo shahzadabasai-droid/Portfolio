@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Shahzad Abbas</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            // Replace with your actual Public Key from EmailJS
+            emailjs.init("sMofGUuK2iWJJJ312");
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <div class="logo-circle">
+                <img src="assets/images/profile.jpeg" alt="NR"
+                    onerror="this.style.display='none'; this.parentElement.innerText='NR'">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="expertise.html">Expertise</a></li>
+                <li><a href="https://drive.google.com/uc?export=download&id=1vfHmnOQDVTF6IcN853IliVgiRe4xxBF5"
+                        onclick="downloadResume(event); return false;"
+                        download="Shahzad_Abbas_Data_Scientist_Resume.pdf">Resume</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-wrapper-full">
+
+        <!-- Hero / Professional Summary Section -->
+        <div class="about-container" style="align-items: flex-start; margin-bottom: 100px; padding-top: 40px;">
+            <div class="about-image" style="flex: 0 0 250px;">
+                <div class="hero-profile-img">
+                    <img src="assets/images/profile.jpeg" alt="Shahzad Abbas">
+                </div>
+            </div>
+            <div class="about-text" style="max-width: 800px; flex: 1;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 10px; font-weight: 700;">Shahzad Abbas</h1>
+                <h2 style="font-size: 1.8rem; margin-bottom: 25px;"><span class="gradient-text">Data Scientist | AI &
+                        LLM Systems</span></h2>
+
+                <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">
+                    A Data Scientist with <strong>around 5 years of experience</strong> delivering AI-driven, scalable
+                    solutions across domains such as retail, telecom, real estate, and healthcare. I apply advanced
+                    <strong>Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Generative
+                        AI, Time Series Forecasting, and MLOps</strong> to solve real-world business problems.
+                </p>
+
+                <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">
+                    I specialize in designing and deploying <strong>LLM-powered chatbots</strong> and intelligent
+                    systems using OpenAI, Google, and other leading LLM platforms, including fine-tuning open-source
+                    models such as <strong>Gemma, LLaMA, and Qwen</strong> for the <strong>Arabic language</strong>.
+                </p>
+
+                <div style="margin-top: 30px;">
+                    <p
+                        style="color: white; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; opacity: 0.8;">
+                        Selected Impact</p>
+                    <ul style="list-style: none; padding: 0;">
+                        <li
+                            style="color: var(--text-secondary); margin-bottom: 12px; display: flex; gap: 12px; align-items: flex-start;">
+                            <span style="color: var(--primary-color); font-size: 0.8rem; margin-top: 5px;">⬤</span>
+                            <span><strong>Increased churn recall from 24% to 87%</strong> across 650+ branches while
+                                maintaining <strong>zero production incidents</strong>.</span>
+                        </li>
+                        <li
+                            style="color: var(--text-secondary); margin-bottom: 12px; display: flex; gap: 12px; align-items: flex-start;">
+                            <span style="color: var(--primary-color); font-size: 0.8rem; margin-top: 5px;">⬤</span>
+                            <span><strong>Saved PKR 124M annually</strong> for Faysal Bank by reducing ATM cash
+                                shortages by <strong>90%</strong> via Prophet-based optimization.</span>
+                        </li>
+                        <li
+                            style="color: var(--text-secondary); margin-bottom: 12px; display: flex; gap: 12px; align-items: flex-start;">
+                            <span style="color: var(--primary-color); font-size: 0.8rem; margin-top: 5px;">⬤</span>
+                            <span><strong>Reduced excess cash holdings by 40%</strong>, boosting allocation efficiency
+                                and maintaining a <strong>30% minimum cash availability</strong> nationwide.</span>
+                        </li>
+                        <li
+                            style="color: var(--text-secondary); margin-bottom: 12px; display: flex; gap: 12px; align-items: flex-start;">
+                            <span style="color: var(--primary-color); font-size: 0.8rem; margin-top: 5px;">⬤</span>
+                            <span><strong>Enhanced model performance by 25%</strong> through error analysis, improved
+                                data quality, and hyperparameter tuning.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Stats -->
+                <div style="display: flex; gap: 50px; margin-top: 50px; flex-wrap: wrap; align-items: baseline;">
+                    <div>
+                        <h3 class="gradient-text" style="font-size: 2.2rem; margin-bottom: 5px; font-weight: 700;"><span
+                                class="counter" data-target="5">0</span>+</h3>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">
+                            Years Exp</p>
+                    </div>
+                    <div>
+                        <h3 class="gradient-text" style="font-size: 2.2rem; margin-bottom: 5px; font-weight: 700;"><span
+                                class="counter" data-target="80">0</span>+</h3>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">
+                            Projects</p>
+                    </div>
+                    <div>
+                        <h3 class="gradient-text" style="font-size: 2.2rem; margin-bottom: 5px; font-weight: 700;">PKR
+                            <span class="counter" data-target="124">0</span>M
+                        </h3>
+                        <p
+                            style="color: var(--text-secondary); font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px;">
+                            Annual Savings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-wrapper">
+        <div class="container">
+
+            <!-- Experience Section -->
+            <h2 class="page-title"><span class="gradient-text">Professional Experience</span></h2>
+            <p class="page-subtitle" style="font-size: 0.85rem; opacity: 0.7; margin-bottom: 10px;">
+                Professional roles focused on scalable, real-world solutions
+            </p>
+
+            <div class="experience-grid">
+
+                <!-- AB {Ark} Experience -->
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-info-with-logo" style="width: 100%;">
+                            <img src="assets/images/ab_ark_logo.png" alt="AB {Ark}" class="company-logo-img"
+                                onerror="this.src='https://via.placeholder.com/60/111420/8b5cf6?text=AB'">
+                            <div style="flex: 1;">
+                                <div class="job-title">AI / LLM Engineer</div>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <div class="company-name">AB {Ark} , Pakistan</div>
+                                    <div class="job-date">May 2025 - Present</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <ul class="job-achievements">
+                        <li><strong>Boosted evaluation accuracy by 10%</strong> by designing an LLM Judge framework
+                            across
+                            17 quality criteria.</li>
+                        <li><strong>Reduced inference latency to ~100ms</strong> through quantization and batching for
+                            high-scale agentic systems.</li>
+                        <li>
+                            <strong>Automated customer support evaluation</strong> for 50K+ weekly conversations using
+                            Agentic RAG, designing scalable retrieval
+
+                        </li>
+                        <li>
+                            <strong>Outperformed GPT-4.1 in niche tasks</strong> by fine-tuning SLMs (Gemma, Qwen) for
+                            query routing, improving accuracy and inference efficiency.
+                        </li>
+                        <li>
+                            <strong>Architected a Generative AI chatbot </strong>for an academic institution using Azure
+                            OpenAI & Cognitive Search, achieving 83% output faithfulness with RAG pipelines.
+                        </li>
+
+                    </ul>
+
+                    <div class="tech-stack-chips">
+                        <span class="tech-chip">Gemma/Qwen</span>
+                        <span class="tech-chip">Agentic RAG</span>
+                        <span class="tech-chip">Fine-Tuning</span>
+                        <span class="tech-chip">Quantization</span>
+                        <span class="tech-chip">LLMOps</span>
+                    </div>
+                </div>
+
+                <!-- TenX Experience -->
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="job-info-with-logo" style="width: 100%;">
+                            <img src="assets/images/tenx_logo.png" alt="TenX" class="company-logo-img"
+                                onerror="this.src='https://via.placeholder.com/60/111420/8b5cf6?text=TX'">
+                            <div style="flex: 1;">
+                                <div class="job-title">Data Scientist</div>
+                                <div style="display: flex; justify-content: space-between; align-items: center;">
+                                    <div class="company-name">TenX, Pakistan</div>
+                                    <div class="job-date">Oct 2022 - Apr 2025</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <ul class="job-achievements">
+                        <li><strong>Increased churn recall from 24% to 87%</strong> by engineering robust ML models for
+                            banking services.</li>
+                        <li><strong>Saved PKR 124M annually</strong> for Faysal Bank by developing a Prophet-based ATM
+                            cash
+                            optimization system.</li>
+                        <li><strong>Reduced excess cash holdings by 40%</strong>, boosting allocation efficiency and
+                            maintaining a <strong>30% minimum cash availability
+                                nationwide</strong>.</li>
+                        <li><strong>Enhanced model performance by 25%</strong> through error analysis, improved data
+                            quality, and <strong>hyperparameter
+                                tuning</strong>.</li>
+
+                        <li><strong>Spearheaded containerization and <strong>CI/CD pipeline</strong> migration to GitHub
+                                Actions and
+                                Kubernetes, cutting deployment time </strong> from hours to under 10 minutes.</li>
+
+
+                    </ul>
+
+                    <div class="tech-stack-chips">
+                        <span class="tech-chip">Prophet</span>
+                        <span class="tech-chip">Time Series Forecasting</span>
+                        <span class="tech-chip">Machine Learning</span>
+                        <span class="tech-chip">MLOps</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Achievements Section -->
+            <h2 class="page-title" style="margin-top: 80px;"><span class="gradient-text">Achievements</span></h2>
+            <p class="page-subtitle">Recognitions & Awards</p>
+
+            <div class="grid-container"
+                style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-bottom: 60px;">
+                <!-- Achievement 1 -->
+                <div class="content-card"
+                    style="padding: 40px 30px; min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <div class="card-icon" style="margin-bottom: 20px;">
+                        <i class="fas fa-trophy"
+                            style="color: #f59e0b; filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.4));"></i>
+                    </div>
+                    <h3 style="font-size: 1.15rem; line-height: 1.5; margin-bottom: 0;"><strong>2nd Position</strong> in
+                        SastaTicket Hackathon</h3>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="content-card"
+                    style="padding: 40px 30px; min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <div class="card-icon" style="margin-bottom: 20px;">
+                        <i class="fas fa-award"
+                            style="color: #10b981; filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.4));"></i>
+                    </div>
+                    <h3 style="font-size: 1.15rem; line-height: 1.5; margin-bottom: 0;">Won <strong>Rising Talent
+                            Award</strong></h3>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="content-card"
+                    style="padding: 40px 30px; min-height: 200px; display: flex; flex-direction: column; justify-content: center;">
+                    <div class="card-icon" style="margin-bottom: 20px;">
+                        <i class="fas fa-medal"
+                            style="color: #3b82f6; filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.4));"></i>
+                    </div>
+                    <h3 style="font-size: 1.15rem; line-height: 1.5; margin-bottom: 0;"><strong>2x Monthly
+                            Awards</strong> &
+                        <strong>1x Quarterly Award</strong> Achieved
+                    </h3>
+                </div>
+            </div>
+
+
+            <!-- Education Section -->
+            <h2 class="page-title" style="margin-top: 60px;"><span class="gradient-text">Education</span></h2>
+            <p class="page-subtitle">Academic background</p>
+
+            <div class="education-resume-container">
+                <!-- Education Entry 1 -->
+                <div class="education-resume-item">
+                    <div class="edu-main-info">
+                        <div class="edu-degree">BSCS (Bachelor of Computer Science)</div>
+                        <div class="edu-university">Bachelor, Computer Science</div>
+                        <div class="edu-cgpa">CGPA: 3.7</div>
+                    </div>
+                    <div class="edu-date">Oct 2017 – Oct 2021</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>ABOUT ME</h3>
+                    <p>A Data Scientist with a Passion for Solving Real-World Problems I specialize in designing and
+                        deploying AI-driven applications. I thrive on developing solutions using machine learning,
+                        deep
+                        learning, and natural language processing (NLP) to address practical challenges.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>PROFESSIONAL LINKS</h3>
+                    <ul class="footer-links-list">
+                        <!-- LinkedIn disabled
+                        <li><a href="https://www.linkedin.com/in/noman-rafique-570027203/" target="_blank"><i
+                                    class="fab fa-linkedin"></i> LinkedIn</a></li>
+                        -->
+                        <li><a href="https://github.com/shahzadabasai-droid" target="_blank"><i class="fab fa-github"></i>
+                                GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>GET IN TOUCH</h3>
+                    <ul class="footer-links-list">
+                        <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=shahzadabas.ai@gmail.com"
+                                target="_blank"><i class="fas fa-envelope"></i> Email Me</a></li>
+                        <li><a href="https://wa.me/923460842762" target="_blank"><i class="fab fa-whatsapp"></i>
+                                WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Shahzad Abbas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
